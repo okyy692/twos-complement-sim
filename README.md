@@ -25,7 +25,8 @@ python twos_complement_sim.py
 
 > 提交前在此处粘贴程序实际运行截图（截图保存到仓库后，使用下面的 Markdown 图片语法引用）：
 
-![程序运行截图](./screenshot.png)
+![<img width="1496" height="984" alt="image" src="https://github.com/user-attachments/assets/1f5e2e65-4505-40b2-8b34-5c7319cbfc13" />
+](./screenshot.png)
 
 ### 操作示例
 
