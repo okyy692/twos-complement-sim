@@ -82,7 +82,7 @@ class TwoComplementApp:
     def __init__(self, root):
         self.root = root
         self.root.title("十进制转二进制补码动态演示系统")
-        self.root.geometry("1100x700")
+        self.root.geometry("1000x650")
         self.root.configure(bg="#F3F4F6")
 
         # 状态变量
