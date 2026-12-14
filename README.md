@@ -55,6 +55,14 @@ python test_cases.py
 - 输入超出位宽范围的数字（如 8 位下输入 `128`）：日志区红色提示溢出；
   *Out-of-range input (e.g. `128` in 8-bit) raises a red overflow warning in the log area.*
 
+## 🔄 转换流程 / Conversion Flow
+
+下图说明带符号负数从真值到补码的完整演算链路（以 `-13`、8 位为例，符号位红色高亮）：
+
+*The diagram below traces a signed negative value from its magnitude to two's complement (`-13`, 8-bit; sign bit in red).*
+
+![补码转换流程图](./flow-diagram.png)
+
 ## 📁 文件结构 / File Structure
 
 | 文件 / File | 说明 / Description | 负责人 / Owner |
@@ -66,6 +74,8 @@ python test_cases.py
 | `AI_Prompts_Log.md` | AI 辅助编程（Vibe Coding）记录 / AI-assisted programming (Vibe Coding) log | 罗祥宇 |
 | `demo_notes.md` | 演示用例与讲稿、联调记录 / Demo cases, script notes and integration record | 李骏辉 |
 | `screenshot.png` | 程序运行截图 / Application screenshot | 常李佐臣 |
+| `flow-diagram.png` | 补码转换流程示意图 / Conversion flow diagram | 田鸿杰 |
+| `LICENSE` | MIT 开源协议文本 / MIT license text | 田鸿杰 |
 
 ## 🌿 分支说明 / Branches
 
@@ -91,5 +101,5 @@ python test_cases.py
 
 ## 📄 开源协议 / License
 
-本项目仅供课程教学学习使用，遵循 MIT License。
-*This project is for course teaching and learning only, released under the MIT License.*
+本项目仅供课程教学学习使用，遵循 MIT License，协议全文见 [`LICENSE`](./LICENSE)。
+*This project is for course teaching and learning only, released under the MIT License; see [`LICENSE`](./LICENSE) for the full text.*
