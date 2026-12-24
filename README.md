@@ -73,6 +73,7 @@ python test_cases.py
 | `Project_Requirements_and_Design.md` | 项目需求与设计文档 / Requirements and design document | 罗祥宇 |
 | `AI_Prompts_Log.md` | AI 辅助编程（Vibe Coding）记录 / AI-assisted programming (Vibe Coding) log | 罗祥宇 |
 | `demo_notes.md` | 演示用例与讲稿、联调记录 / Demo cases, script notes and integration record | 李骏辉 |
+| `presentation_script.md` | 录屏讲解稿：背景、代码讲解、演示步骤与答疑预案 / Recording script: overview, code walkthrough, demo steps and Q&A prep | 李骏辉 |
 | `screenshot.png` | 程序运行截图 / Application screenshot | 常李佐臣 |
 | `flow-diagram.png` | 补码转换流程示意图 / Conversion flow diagram | 田鸿杰 |
 | `LICENSE` | MIT 开源协议文本 / MIT license text | 田鸿杰 |
@@ -97,7 +98,7 @@ python test_cases.py
 | 张怡兴 | 2610250880 | mortal985 | 算法开发 | 补码转换、溢出判断、边界校验 |
 | 罗祥宇 | 2610250605 | Zephyr-Luo985 | 文档工程师 | 需求文档、AI 辅助编程记录 |
 | 常李佐臣 | 2610251483 | Angry-squash | 测试演示 | 功能测试、截图、演示清单 |
-| 李骏辉 | 2610251415 | SonicKing123 | 联调演示 | 代码联调、演示用例补充、文档校对 |
+| 李骏辉 | 2610251415 | SonicKing123 | 联调与演示 | 算法/界面模块对接联调、演示用例与讲稿整理、文档校对 |
 
 ## 📄 开源协议 / License
 
